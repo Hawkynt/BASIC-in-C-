@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="BASIC-in-C-: The header your C++ professor warned you about — classic line-numbered BASIC (GOTO, GOSUB, DATA, FOR…TO/STEP, PRINT) embedded straight into modern C++ with a single #include &quot;BASIC.h&quot;, complete with an eleven-part text-mode demo and a snake game to prove it.">
+<title>BASIC-in-C-</title>
+<style>
+  .bg{fill:#ffffff}.edge{stroke:#d0d7de}.title{fill:#1f2328}.pitch{fill:#59636e}.chip{fill:#f6f8fa;stroke:#d0d7de}.chiptext{fill:#1f2328}.lang{fill:#59636e}
+  @media (prefers-color-scheme: dark){.bg{fill:#0d1117}.edge{stroke:#30363d}.title{fill:#f0f6fc}.pitch{fill:#9198a1}.chip{fill:#151b23;stroke:#3d444d}.chiptext{fill:#f0f6fc}.lang{fill:#9198a1}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+</style>
+<clipPath id="card"><rect x="0" y="0" width="1200" height="400" rx="16"/></clipPath>
+<rect class="bg edge" x="0.5" y="0.5" width="1199" height="399" rx="16" stroke-width="1"/>
+<rect x="0" y="0" width="1200" height="8" fill="#f34b7d" clip-path="url(#card)"/>
+<circle cx="1081" cy="78" r="8" fill="#f34b7d"/>
+<text class="lang" x="1099" y="86" font-size="22">C++</text>
+<text class="title" x="64" y="112" font-size="64" font-weight="700">BASIC-in-C-</text>
+<text class="pitch" x="64" y="176" font-size="26">The header your C++ professor warned you about — classic line-numbered</text>
+<text class="pitch" x="64" y="214" font-size="26">BASIC (GOTO, GOSUB, DATA, FOR…TO/STEP, PRINT) embedded straight into</text>
+<text class="pitch" x="64" y="252" font-size="26">modern C++ with a single #include &quot;BASIC.h&quot;, complete with an…</text>
+<rect class="chip" x="64" y="292" width="236" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="182" y="321" font-size="20" text-anchor="middle">Line-numbered BASIC</text>
+<rect class="chip" x="314" y="292" width="144" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="386" y="321" font-size="20" text-anchor="middle">One header</text>
+<rect class="chip" x="472" y="292" width="205" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="574.5" y="321" font-size="20" text-anchor="middle">Text-mode output</text>
+<rect class="chip" x="691" y="292" width="236" height="44" rx="22" stroke-width="1"/>
+<text class="chiptext" x="809" y="321" font-size="20" text-anchor="middle">An eleven-part demo</text>
+</svg>
