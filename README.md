@@ -19,6 +19,8 @@
 
 > The header your C++ professor warned you about — classic line-numbered BASIC (GOTO, GOSUB, DATA, FOR…TO/STEP, PRINT) embedded straight into modern C++ with a single `#include "BASIC.h"`, complete with an eleven-part text-mode demo and a snake game to prove it.
 
+![BASIC-in-C-](docs/hero.svg)
+
 ---
 
 ## 🧭 Vision
